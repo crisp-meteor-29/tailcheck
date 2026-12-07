@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailCheck — Solana token due diligence</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 920px;
+         margin: 32px auto; padding: 0 20px; color: #1c2333; line-height: 1.55; }
+  h1 { font-size: 26px; margin-bottom: 4px; }
+  .sub { color: #64748b; margin-top: 0; }
+  form { display: flex; gap: 8px; margin: 20px 0; flex-wrap: wrap; }
+  input[type=text] { flex: 1; min-width: 220px; padding: 10px 12px; font-size: 16px;
+                    border: 1px solid #cbd5e1; border-radius: 8px; }
+  button { padding: 10px 18px; font-size: 16px; border: 0; border-radius: 8px;
+           background: #2563eb; color: #fff; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; }
+  .chip { display: inline-block; padding: 4px 10px; margin: 0 6px 6px 0; border: 1px solid #cbd5e1;
+          border-radius: 999px; background: #f8fafc; cursor: pointer; font-size: 14px; }
+  #status { color: #64748b; }
+  #result table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  #result th, #result td { border: 1px solid #e3e6ee; padding: 8px 10px; text-align: left; font-size: 14px; }
+  #result th { background: #f4f6fa; }
+  #result a { color: #2563eb; }
+  #result h2 { font-size: 19px; margin-top: 32px; border-bottom: 1px solid #e3e6ee; padding-bottom: 6px; }
+  #result code { background: #f4f6fa; padding: 2px 5px; border-radius: 4px; font-size: 13px; }
+  .badge { display: inline-block; padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 15px; }
+  .good { background: #dcfce7; color: #166534; } .ok { background: #fef9c3; color: #854d0e; }
+  .warn { background: #ffedd5; color: #9a3412; } .bad { background: #fee2e2; color: #991b1b; }
+  .muted { color: #64748b; font-size: 13px; }
+  .links a { margin-right: 14px; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>TailCheck</h1>
+<p class="sub">Token due-diligence agent for Solana. Paste a ticker or a mint address —
+every figure in the memo links back to the live data it came from.</p>
+
+<form id="form">
+  <input id="q" type="text" placeholder="e.g. BONK, JUP, or a mint address" autocomplete="off" spellcheck="false">
+  <button id="go" type="submit">Run diligence</button>
+</form>
+<p>
+  Try:
+  <span class="chip" data-q="BONK">BONK</span>
+  <span class="chip" data-q="JUP">JUP</span>
+  <span class="chip" data-q="WIF">WIF</span>
+  <span class="chip" data-q="RAY">RAY</span>
+</p>
+<p id="status"></p>
+<p class="links" id="downloads" style="display:none">
+  <a id="dl-md" href="#">Download Markdown memo</a>
+  <a id="dl-json" href="#">Raw JSON report</a>
+</p>
+<div id="result"></div>
+<p class="muted">Market data by CoinGecko · Pool data by GeckoTerminal · Onchain data by Solana RPC ·
+Security data by RugCheck. Research output, not investment advice.</p>
+
+<script>
+const form = document.getElementById('form');
+const input = document.getElementById('q');
+const go = document.getElementById('go');
+const status = document.getElementById('status');
+const result = document.getElementById('result');
+const downloads = document.getElementById('downloads');
+
+async function run(q) {
+  go.disabled = true;
+  status.textContent = 'Gathering live data from CoinGecko, GeckoTerminal, Solana RPC and RugCheck…';
+  result.innerHTML = '';
+  downloads.style.display = 'none';
+  try {
+    const res = await fetch('/api/diligence?q=' + encodeURIComponent(q) + '&format=html');
+    if (!res.ok) {
+      const err = await res.json().catch(() => ({}));
+      throw new Error(err.error || ('HTTP ' + res.status));
+    }
+    const html = await res.text();
+    const body = html.split('<body>')[1].split('</body>')[0];
+    result.innerHTML = body;
+    status.textContent = '';
+    document.getElementById('dl-md').href = '/api/diligence?q=' + encodeURIComponent(q) + '&format=md';
+    document.getElementById('dl-json').href = '/api/diligence?q=' + encodeURIComponent(q) + '&format=json';
+    downloads.style.display = 'block';
+  } catch (e) {
+    status.textContent = 'Failed: ' + e.message + ' — please try again.';
+  } finally {
+    go.disabled = false;
+  }
+}
+
+form.addEventListener('submit', (e) => { e.preventDefault(); const q = input.value.trim(); if (q) run(q); });
+document.querySelectorAll('.chip').forEach(ch => ch.addEventListener('click', () => {
+  input.value = ch.dataset.q; run(ch.dataset.q);
+}));
+</script>
+</body>
+</html>

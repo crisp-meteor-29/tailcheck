@@ -1,0 +1,309 @@
+{
+  "query": "BONK",
+  "generated_at": "2026-12-07 15:54 UTC",
+  "token": {
+    "name": "Bonk",
+    "symbol": "BONK",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "coingecko_id": "bonk",
+    "coingecko_url": "https://www.coingecko.com/en/coins/bonk",
+    "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "solscan_url": "https://solscan.io/token/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+  },
+  "resolution": {
+    "method": "ticker",
+    "candidates": [
+      {
+        "id": "bonk",
+        "name": "Bonk",
+        "symbol": "BONK",
+        "market_cap_rank": 155,
+        "has_solana": true
+      }
+    ],
+    "note": null
+  },
+  "market": {
+    "price_usd": 1.96e-06,
+    "market_cap_usd": 173027167.0,
+    "fdv_usd": 173027167.0,
+    "volume_24h_usd": 23603868.0,
+    "change_1h_pct": 2.21725,
+    "change_24h_pct": 4.28802,
+    "change_7d_pct": -5.4346,
+    "change_30d_pct": -30.28766,
+    "ath_usd": 5.825e-05,
+    "ath_change_pct": -96.62957,
+    "ath_date": "2024-11-19",
+    "circulating_supply": 87994262385325.45,
+    "total_supply": 87994262403093.64,
+    "max_supply": 87995282867000.55,
+    "market_cap_rank": 155,
+    "categories": [
+      "BNB Chain Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Meme",
+      "Arbitrum Ecosystem",
+      "Ethereum Ecosystem",
+      "Aptos Ecosystem",
+      "Dog-Themed",
+      "Solana Meme",
+      "Neon Ecosystem",
+      "GMCI Meme Index",
+      "GMCI Index",
+      "Made in USA",
+      "Unichain Ecosystem",
+      "Coinbase 50 Index",
+      "4chan-Themed"
+    ],
+    "homepage": "https://www.bonkcoin.com/",
+    "last_updated": "2026-12-07T15:53:55.000Z"
+  },
+  "history": {
+    "points": 721,
+    "high_30d_usd": 2.884719186121806e-06,
+    "low_30d_usd": 1.632557076880011e-06,
+    "last_usd": 1.963900293905359e-06,
+    "drawdown_from_high_pct": -31.92057295027003,
+    "change_30d_pct": -29.766655649122587,
+    "daily_volatility_pct": 5.924373026570966
+  },
+  "liquidity": {
+    "pools": [
+      {
+        "name": "Bonk / SOL",
+        "dex": "",
+        "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "liquidity_usd": 191435.1633,
+        "volume_24h_usd": 313832.029090771,
+        "price_usd": 1.967637938e-06,
+        "url": "https://www.geckoterminal.com/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9"
+      },
+      {
+        "name": "Bonk / USDC",
+        "dex": "",
+        "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+        "liquidity_usd": 187836.9827,
+        "volume_24h_usd": 212271.190237933,
+        "price_usd": 1.974793273e-06,
+        "url": "https://www.geckoterminal.com/solana/pools/31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777"
+      },
+      {
+        "name": "Bonk / SOL",
+        "dex": "",
+        "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
+        "liquidity_usd": 82746.2373,
+        "volume_24h_usd": 741.6282096498,
+        "price_usd": 1.977233237e-06,
+        "url": "https://www.geckoterminal.com/solana/pools/BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez"
+      },
+      {
+        "name": "Bonk / USDC",
+        "dex": "",
+        "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
+        "liquidity_usd": 61987.4682,
+        "volume_24h_usd": 231610.122890707,
+        "price_usd": 1.967988634e-06,
+        "url": "https://www.geckoterminal.com/solana/pools/5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J"
+      },
+      {
+        "name": "Bonk / SOL",
+        "dex": "",
+        "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
+        "liquidity_usd": 49345.2604,
+        "volume_24h_usd": 7853.1786885355,
+        "price_usd": 1.977068828e-06,
+        "url": "https://www.geckoterminal.com/solana/pools/3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1"
+      }
+    ],
+    "pools_counted": 20,
+    "total_liquidity_usd": 1311384.116147544,
+    "total_volume_24h_usd": 849794.699856513,
+    "volume_liquidity_ratio": 0.6480135677965635
+  },
+  "chain": {
+    "supply": {
+      "amount": "8799426238532546030",
+      "decimals": 5,
+      "uiAmount": 87994262385325.45,
+      "uiAmountString": "87994262385325.4603"
+    },
+    "supply_error": null,
+    "largest": null,
+    "largest_error": "HTTP 429 for https://api.mainnet-beta.solana.com:  {\"jsonrpc\":\"2.0\",\"error\":{\"code\": 429,\"message\":\"Too many requests for a specific RPC call\"}, \"id\": 1 } \r\n",
+    "mint_info": {
+      "decimals": 5,
+      "freezeAuthority": null,
+      "isInitialized": true,
+      "mintAuthority": null,
+      "supply": "8799426238532546030"
+    }
+  },
+  "security": {
+    "score_normalised": 7,
+    "score_raw": 101,
+    "rugged": false,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "risks": [
+      {
+        "name": "Mutable metadata",
+        "level": "warn",
+        "description": "Token metadata can be changed by the owner",
+        "score": 100
+      }
+    ],
+    "top_holders": [
+      {
+        "address": "2vPvEovB1gw8bAUqasThEv6YMAdJ77AU3RxiUNqknEiw",
+        "owner": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+        "pct": 10.395104095786097,
+        "insider": false
+      },
+      {
+        "address": "5hpfC9VBxVcoW9opCnM2PqR6YWRLBzrBpabJTZnwwNiw",
+        "owner": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+        "pct": 9.485785241361446,
+        "insider": false
+      },
+      {
+        "address": "3Rfm6uh8YCseDSCBwtAtUudCHDM99g6WPPcr8LXhxDnS",
+        "owner": "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
+        "pct": 6.035374214403641,
+        "insider": false
+      },
+      {
+        "address": "EHQPpncJDsLdpskV7EfrR6pCZRkCqJJNcvgPRsBQzq8E",
+        "owner": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+        "pct": 3.055393561349831,
+        "insider": false
+      },
+      {
+        "address": "6jFRDDFQDCasLcWVMtixuu1eQCDnMhCttXktVeL7cEYM",
+        "owner": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+        "pct": 2.9534665259784,
+        "insider": false
+      },
+      {
+        "address": "EkJbghrin4HbD2Bx8sGQ4LWyY8DDksTnxJDsq2Tj8Hqb",
+        "owner": "DDrxSAP14UxBJ9Xz2EaqM9WSTuavX6SuBNtsDpiVhGr6",
+        "pct": 2.5062242867969045,
+        "insider": false
+      },
+      {
+        "address": "3G5o7G4EZFV6ayPHMMkigGRP51SgANqEUmCgu97X42x4",
+        "owner": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
+        "pct": 2.024855885265181,
+        "insider": false
+      },
+      {
+        "address": "CDV3tvd7XwNez9crbEmJpPjdNXceM1Ro5iHqTiaUKt2w",
+        "owner": "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
+        "pct": 1.7903421951780167,
+        "insider": false
+      },
+      {
+        "address": "Ds3YuzGS7RVMJ85ddaGk6H1BZJZFAxAMxgcYe3JwPGHe",
+        "owner": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
+        "pct": 1.309777442007814,
+        "insider": false
+      },
+      {
+        "address": "3bYqu63xiF13prJMhwoxozTHGeRoLdkhWXyaJEfbsdCs",
+        "owner": "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
+        "pct": 1.243174709150495,
+        "insider": false
+      }
+    ],
+    "top10_share_pct": 40.799498157277824,
+    "largest_holder_pct": 10.395104095786097,
+    "total_holders": 2128494,
+    "total_market_liquidity_usd": 1107506.6951282488,
+    "lockers_count": 14,
+    "lockers": true,
+    "creator": "9AhKqLR67hwapvG8SA2JFXaCshXc9nALJjpKaHZrsbkw",
+    "mutable_metadata": true
+  },
+  "comparables": {
+    "category": "Solana Meme",
+    "category_id": "solana-meme-coins",
+    "rows": [
+      {
+        "id": "official-trump",
+        "name": "Official Trump",
+        "symbol": "TRUMP",
+        "market_cap_usd": 229924421.0,
+        "change_24h_pct": -1.38999,
+        "url": "https://www.coingecko.com/en/coins/official-trump"
+      },
+      {
+        "id": "pudgy-penguins",
+        "name": "Pudgy Penguins",
+        "symbol": "PENGU",
+        "market_cap_usd": 219598318.0,
+        "change_24h_pct": -1.61778,
+        "url": "https://www.coingecko.com/en/coins/pudgy-penguins"
+      },
+      {
+        "id": "dogwifcoin",
+        "name": "dogwifhat",
+        "symbol": "WIF",
+        "market_cap_usd": 126094399.0,
+        "change_24h_pct": -1.25143,
+        "url": "https://www.coingecko.com/en/coins/dogwifcoin"
+      },
+      {
+        "id": "useless-3",
+        "name": "Useless Coin",
+        "symbol": "USELESS",
+        "market_cap_usd": 80078573.0,
+        "change_24h_pct": -0.94715,
+        "url": "https://www.coingecko.com/en/coins/useless-3"
+      }
+    ]
+  },
+  "score": {
+    "value": 87,
+    "band": "Lower risk",
+    "deductions": [
+      {
+        "points": -3,
+        "reason": "RugCheck warning: Mutable metadata",
+        "source": "RugCheck"
+      },
+      {
+        "points": -10,
+        "reason": "Top 10 holders own 40.8% of supply",
+        "source": "RugCheck"
+      }
+    ],
+    "partial_data": true
+  },
+  "gaps": [
+    "Solana RPC getTokenLargestAccounts rate-limited; holder data below comes from RugCheck instead."
+  ],
+  "sources": [
+    {
+      "label": "CoinGecko coin page",
+      "url": "https://www.coingecko.com/en/coins/bonk"
+    },
+    {
+      "label": "GeckoTerminal token page",
+      "url": "https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+    },
+    {
+      "label": "Solscan token page",
+      "url": "https://solscan.io/token/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+    },
+    {
+      "label": "RugCheck report",
+      "url": "https://rugcheck.xyz/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263"
+    },
+    {
+      "label": "CoinGecko category: Solana Meme",
+      "url": "https://www.coingecko.com/en/categories/solana-meme-coins"
+    }
+  ]
+}
