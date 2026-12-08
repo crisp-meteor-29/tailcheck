@@ -1,6 +1,6 @@
 {
   "query": "BONK",
-  "generated_at": "2026-12-07 15:54 UTC",
+  "generated_at": "2026-12-08 03:16 UTC",
   "token": {
     "name": "Bonk",
     "symbol": "BONK",
@@ -25,19 +25,19 @@
     "note": null
   },
   "market": {
-    "price_usd": 1.96e-06,
-    "market_cap_usd": 173027167.0,
-    "fdv_usd": 173027167.0,
-    "volume_24h_usd": 23603868.0,
-    "change_1h_pct": 2.21725,
-    "change_24h_pct": 4.28802,
-    "change_7d_pct": -5.4346,
-    "change_30d_pct": -30.28766,
+    "price_usd": 1.94e-06,
+    "market_cap_usd": 170377495.0,
+    "fdv_usd": 170377495.0,
+    "volume_24h_usd": 21915914.0,
+    "change_1h_pct": -0.11247,
+    "change_24h_pct": 1.4448,
+    "change_7d_pct": -12.59487,
+    "change_30d_pct": -30.17048,
     "ath_usd": 5.825e-05,
-    "ath_change_pct": -96.62957,
+    "ath_change_pct": -96.67594,
     "ath_date": "2024-11-19",
-    "circulating_supply": 87994262385325.45,
-    "total_supply": 87994262403093.64,
+    "circulating_supply": 87994262192035.8,
+    "total_supply": 87994262192035.8,
     "max_supply": 87995282867000.55,
     "market_cap_rank": 155,
     "categories": [
@@ -59,76 +59,76 @@
       "4chan-Themed"
     ],
     "homepage": "https://www.bonkcoin.com/",
-    "last_updated": "2026-12-07T15:53:55.000Z"
+    "last_updated": "2026-12-08T03:15:58.000Z"
   },
   "history": {
-    "points": 721,
+    "points": 720,
     "high_30d_usd": 2.884719186121806e-06,
     "low_30d_usd": 1.632557076880011e-06,
-    "last_usd": 1.963900293905359e-06,
-    "drawdown_from_high_pct": -31.92057295027003,
-    "change_30d_pct": -29.766655649122587,
-    "daily_volatility_pct": 5.924373026570966
+    "last_usd": 1.9339660265686626e-06,
+    "drawdown_from_high_pct": -32.95825687738183,
+    "change_30d_pct": -30.223794300398076,
+    "daily_volatility_pct": 5.845142946676446
   },
   "liquidity": {
     "pools": [
       {
-        "name": "Bonk / SOL",
-        "dex": "",
-        "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
-        "liquidity_usd": 191435.1633,
-        "volume_24h_usd": 313832.029090771,
-        "price_usd": 1.967637938e-06,
-        "url": "https://www.geckoterminal.com/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9"
-      },
-      {
         "name": "Bonk / USDC",
         "dex": "",
         "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
-        "liquidity_usd": 187836.9827,
-        "volume_24h_usd": 212271.190237933,
-        "price_usd": 1.974793273e-06,
+        "liquidity_usd": 186958.5601,
+        "volume_24h_usd": 213309.574785888,
+        "price_usd": 1.935171273e-06,
         "url": "https://www.geckoterminal.com/solana/pools/31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777"
       },
       {
         "name": "Bonk / SOL",
         "dex": "",
+        "address": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+        "liquidity_usd": 186807.6578,
+        "volume_24h_usd": 437750.973017437,
+        "price_usd": 1.931720382e-06,
+        "url": "https://www.geckoterminal.com/solana/pools/5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9"
+      },
+      {
+        "name": "Bonk / SOL",
+        "dex": "",
         "address": "BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez",
-        "liquidity_usd": 82746.2373,
-        "volume_24h_usd": 741.6282096498,
-        "price_usd": 1.977233237e-06,
+        "liquidity_usd": 80511.6705,
+        "volume_24h_usd": 709.5737451941,
+        "price_usd": 1.954198164e-06,
         "url": "https://www.geckoterminal.com/solana/pools/BqnpCdDLPV2pFdAaLnVidmn3G93RP2p5oRdGEY2sJGez"
       },
       {
         "name": "Bonk / USDC",
         "dex": "",
         "address": "5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J",
-        "liquidity_usd": 61987.4682,
-        "volume_24h_usd": 231610.122890707,
-        "price_usd": 1.967988634e-06,
+        "liquidity_usd": 61189.0756,
+        "volume_24h_usd": 194164.348533686,
+        "price_usd": 1.927949403e-06,
         "url": "https://www.geckoterminal.com/solana/pools/5Dp922oSaj9rdLHTxZzq1B7QV7KmwY7U7K1JNCRhc45J"
       },
       {
         "name": "Bonk / SOL",
         "dex": "",
         "address": "3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1",
-        "liquidity_usd": 49345.2604,
-        "volume_24h_usd": 7853.1786885355,
-        "price_usd": 1.977068828e-06,
+        "liquidity_usd": 48114.6816,
+        "volume_24h_usd": 7178.1471151435,
+        "price_usd": 1.931152204e-06,
         "url": "https://www.geckoterminal.com/solana/pools/3ne4mWqdYuNiYrYZC9TrA3FcfuFdErghH97vNPbjicr1"
       }
     ],
     "pools_counted": 20,
-    "total_liquidity_usd": 1311384.116147544,
-    "total_volume_24h_usd": 849794.699856513,
-    "volume_liquidity_ratio": 0.6480135677965635
+    "total_liquidity_usd": 1298149.1632270198,
+    "total_volume_24h_usd": 1025506.17810517,
+    "volume_liquidity_ratio": 0.7899756107810469
   },
   "chain": {
     "supply": {
-      "amount": "8799426238532546030",
+      "amount": "8799426219203579488",
       "decimals": 5,
-      "uiAmount": 87994262385325.45,
-      "uiAmountString": "87994262385325.4603"
+      "uiAmount": 87994262192035.8,
+      "uiAmountString": "87994262192035.79488"
     },
     "supply_error": null,
     "largest": null,
@@ -138,7 +138,7 @@
       "freezeAuthority": null,
       "isInitialized": true,
       "mintAuthority": null,
-      "supply": "8799426238532546030"
+      "supply": "8799426219203579488"
     }
   },
   "security": {
@@ -159,68 +159,68 @@
       {
         "address": "2vPvEovB1gw8bAUqasThEv6YMAdJ77AU3RxiUNqknEiw",
         "owner": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
-        "pct": 10.395104095786097,
+        "pct": 10.395104118620155,
         "insider": false
       },
       {
         "address": "5hpfC9VBxVcoW9opCnM2PqR6YWRLBzrBpabJTZnwwNiw",
         "owner": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-        "pct": 9.485785241361446,
+        "pct": 9.485785262198082,
         "insider": false
       },
       {
         "address": "3Rfm6uh8YCseDSCBwtAtUudCHDM99g6WPPcr8LXhxDnS",
         "owner": "5LnceirzvTMr1Knv2gnw71iM96q35PEGeRZ7iRiXYzA7",
-        "pct": 6.035374214403641,
+        "pct": 6.099588971928347,
         "insider": false
       },
       {
         "address": "EHQPpncJDsLdpskV7EfrR6pCZRkCqJJNcvgPRsBQzq8E",
         "owner": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
-        "pct": 3.055393561349831,
+        "pct": 3.0553935680613598,
         "insider": false
       },
       {
         "address": "6jFRDDFQDCasLcWVMtixuu1eQCDnMhCttXktVeL7cEYM",
         "owner": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
-        "pct": 2.9534665259784,
+        "pct": 2.953466532466034,
         "insider": false
       },
       {
         "address": "EkJbghrin4HbD2Bx8sGQ4LWyY8DDksTnxJDsq2Tj8Hqb",
         "owner": "DDrxSAP14UxBJ9Xz2EaqM9WSTuavX6SuBNtsDpiVhGr6",
-        "pct": 2.5062242867969045,
+        "pct": 2.506224292302119,
         "insider": false
       },
       {
         "address": "3G5o7G4EZFV6ayPHMMkigGRP51SgANqEUmCgu97X42x4",
         "owner": "AVPKzX2QZ8E23SWR728yhMTnnqr9UjAZdgemfaE3qHg5",
-        "pct": 2.024855885265181,
+        "pct": 2.0248558897130136,
         "insider": false
       },
       {
         "address": "CDV3tvd7XwNez9crbEmJpPjdNXceM1Ro5iHqTiaUKt2w",
         "owner": "2Ejnns2Fd5gsZdFJbnkZmQEwbrgoiMc2ikKcS2z2Ps3e",
-        "pct": 1.7903421951780167,
+        "pct": 1.7767537963638558,
         "insider": false
       },
       {
         "address": "Ds3YuzGS7RVMJ85ddaGk6H1BZJZFAxAMxgcYe3JwPGHe",
         "owner": "Am8MAEorCMAKxphqjAz3Ff59NEwPm4W2eS3DQLi2B4hg",
-        "pct": 1.309777442007814,
+        "pct": 1.5121602860110253,
         "insider": false
       },
       {
         "address": "3bYqu63xiF13prJMhwoxozTHGeRoLdkhWXyaJEfbsdCs",
         "owner": "1tjoQzWg21ceMAhyLVs4s2Zc1Pm27mLTcJ9EfEFu7km",
-        "pct": 1.243174709150495,
+        "pct": 1.2431747118812735,
         "insider": false
       }
     ],
-    "top10_share_pct": 40.799498157277824,
-    "largest_holder_pct": 10.395104095786097,
-    "total_holders": 2128494,
-    "total_market_liquidity_usd": 1107506.6951282488,
+    "top10_share_pct": 41.052507429545265,
+    "largest_holder_pct": 10.395104118620155,
+    "total_holders": 2128919,
+    "total_market_liquidity_usd": 1094625.1553179987,
     "lockers_count": 14,
     "lockers": true,
     "creator": "9AhKqLR67hwapvG8SA2JFXaCshXc9nALJjpKaHZrsbkw",
@@ -234,32 +234,32 @@
         "id": "official-trump",
         "name": "Official Trump",
         "symbol": "TRUMP",
-        "market_cap_usd": 229924421.0,
-        "change_24h_pct": -1.38999,
+        "market_cap_usd": 229967718.0,
+        "change_24h_pct": 2.64138,
         "url": "https://www.coingecko.com/en/coins/official-trump"
       },
       {
         "id": "pudgy-penguins",
         "name": "Pudgy Penguins",
         "symbol": "PENGU",
-        "market_cap_usd": 219598318.0,
-        "change_24h_pct": -1.61778,
+        "market_cap_usd": 213018647.0,
+        "change_24h_pct": -3.45203,
         "url": "https://www.coingecko.com/en/coins/pudgy-penguins"
       },
       {
         "id": "dogwifcoin",
         "name": "dogwifhat",
         "symbol": "WIF",
-        "market_cap_usd": 126094399.0,
-        "change_24h_pct": -1.25143,
+        "market_cap_usd": 122401480.0,
+        "change_24h_pct": -4.07961,
         "url": "https://www.coingecko.com/en/coins/dogwifcoin"
       },
       {
         "id": "useless-3",
         "name": "Useless Coin",
         "symbol": "USELESS",
-        "market_cap_usd": 80078573.0,
-        "change_24h_pct": -0.94715,
+        "market_cap_usd": 79005997.0,
+        "change_24h_pct": -0.10583,
         "url": "https://www.coingecko.com/en/coins/useless-3"
       }
     ]
@@ -275,7 +275,7 @@
       },
       {
         "points": -10,
-        "reason": "Top 10 holders own 40.8% of supply",
+        "reason": "Top 10 holders own 41.1% of supply",
         "source": "RugCheck"
       }
     ],

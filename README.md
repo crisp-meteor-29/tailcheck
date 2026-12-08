@@ -90,8 +90,14 @@ examples/         memos produced by live demo runs
 ## Demo
 
 `examples/bonk-memo.md` is a memo produced by a live run against BONK
-on 7 Dec 2026 (run `python3 -m ddagent BONK` to reproduce with fresh
-data). The web UI screenshot is in `examples/`.
+on 8 Dec 2026 (run `python3 -m ddagent BONK` to reproduce with fresh
+data). Screenshots from the same run:
+
+![CLI run](examples/screenshot-cli.png)
+
+![Web UI result](examples/screenshot-webui.png)
+
+![Memo HTML](examples/screenshot-memo.png)
 
 ## Attribution
 
@@ -99,6 +105,10 @@ Market data by [CoinGecko](https://www.coingecko.com/en/api).
 Pool data by [GeckoTerminal](https://www.geckoterminal.com/).
 Onchain data by [Solana](https://solana.com/). Security data by
 [RugCheck](https://rugcheck.xyz/).
+
+## Team
+
+Built by Jack — X: [@JackRenr5ol](https://x.com/JackRenr5ol).
 
 ## Hackathon notes
 
